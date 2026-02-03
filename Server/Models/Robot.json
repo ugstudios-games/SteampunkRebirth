@@ -1,0 +1,83 @@
+{
+  "Model": "NPC/Intelligent/Robot/Models/Robot.blockymodel",
+  "Texture": "NPC/Intelligent/Robot/Models/Model_Textures/texture.png",
+  "EyeHeight": 3.5,
+  "HitBox": {
+    "Max": {
+      "X": 0.9,
+      "Y": 4,
+      "Z": 0.9
+    },
+    "Min": {
+      "X": -0.9,
+      "Y": 0,
+      "Z": -0.9
+    }
+  },
+  "MinScale": 1.2,
+  "MaxScale": 1.2,
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Robot/Models/Animations/Idle.blockyanim"
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Robot/Models/Animations/Walk.blockyanim"
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Robot/Models/Animations/Run.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "Jump": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Robot/Models/Animations/Jump.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false
+        }
+      ]
+    },
+    "Hurt": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Robot/Models/Animations/Hurt.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false
+        }
+      ]
+    },
+    "Death": {
+      "Animations": [
+        {
+          "Animation": "NPC/Intelligent/Robot/Models/Animations/Death.blockyanim",
+          "Looping": false,
+          "BlendingDuration": 0,
+          "Weight": 1.0
+        }
+      ],
+      "NextAnimationDelay": {
+        "Max": 0,
+        "Min": 0
+      },
+      "DisableLocomotion": true
+    }
+  },
+  "Particles": [
+    {
+      "SystemId": "Void_Dragon_Effects",
+      "TargetNodeName": "Chest",
+      "Color": "#00f2ff"
+    }
+  ]
+}
